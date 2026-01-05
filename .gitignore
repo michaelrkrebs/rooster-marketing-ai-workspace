@@ -1,0 +1,54 @@
+# Client Data
+clients/active/*/
+clients/archived/*/
+
+# Sensitive Information
+*.env
+.env.local
+secrets/
+credentials/
+
+# API Keys and Tokens
+**/api-keys.txt
+**/tokens.json
+
+# Client-specific data
+**/client-data/
+**/proprietary/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+.DS_Store
+
+# Reports with sensitive data
+reports/**/sensitive/
+reports/**/*-private.*
+
+# Logs
+*.log
+logs/
+
+# Node modules (if using any automation scripts)
+node_modules/
+package-lock.json
+
+# Python virtual environment (if using Python tools)
+venv/
+__pycache__/
+*.pyc
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup

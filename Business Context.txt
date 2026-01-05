@@ -1,0 +1,235 @@
+Rooster Marketing - Business Context Document
+Company Overview
+Company Name: Rooster Marketing Location: Seattle, Washington Founded: 2019 Team Size: 12 employees Tagline: "Wake Up Your Brand"
+Rooster Marketing is a full-service digital marketing agency based in Seattle's Capitol Hill neighborhood. Founded by former Amazon and Microsoft marketing professionals, Rooster specializes in helping local Seattle businesses establish and grow their digital presence through data-driven strategies and creative execution.
+Company Mission
+To empower local Seattle businesses with enterprise-level marketing strategies and execution, making sophisticated digital marketing accessible and affordable for companies of all sizes.
+Core Services
+1. Digital Marketing
+	•	Search Engine Optimization (SEO)
+	•	Local SEO optimization for Seattle-area visibility
+	•	Technical SEO audits and implementation
+	•	Content optimization and keyword strategy
+	•	Link building and local citation management
+	•	Pay-Per-Click (PPC) Advertising
+	•	Google Ads campaign management
+	•	Facebook and Instagram advertising
+	•	LinkedIn advertising for B2B clients
+	•	Bing Ads management
+	•	Retargeting and remarketing campaigns
+	•	Social Media Marketing
+	•	Platform strategy and management (Instagram, Facebook, LinkedIn, TikTok)
+	•	Community management and engagement
+	•	Influencer partnership coordination
+	•	Social media analytics and reporting
+2. Content Creation & Strategy
+	•	Content Strategy Development
+	•	Content audits and gap analysis
+	•	Editorial calendar planning
+	•	Brand voice and messaging guidelines
+	•	Content distribution strategies
+	•	Content Production
+	•	Blog writing and thought leadership articles
+	•	Website copy and landing pages
+	•	Email marketing content
+	•	Video scripts and storyboarding
+	•	Podcast production support
+	•	Photography and videography (through partner network)
+	•	Content Marketing
+	•	Organic content distribution
+	•	Content amplification strategies
+	•	Guest posting and PR outreach
+	•	User-generated content campaigns
+3. Marketing Automation
+	•	Email Marketing
+	•	Email campaign strategy and design
+	•	Marketing automation workflows
+	•	Drip campaigns and nurture sequences
+	•	Newsletter management
+	•	A/B testing and optimization
+	•	Platforms: Mailchimp, HubSpot, Klaviyo, ActiveCampaign
+	•	Marketing Technology Stack
+	•	CRM integration and management
+	•	Marketing automation platform setup
+	•	Analytics and tracking implementation
+	•	Landing page builders and optimization
+	•	Chatbot implementation
+	•	Lead Generation & Nurturing
+	•	Lead magnet creation
+	•	Conversion funnel optimization
+	•	Lead scoring systems
+	•	Automated follow-up sequences
+4. Creative Services
+	•	Brand Development
+	•	Logo and brand identity design
+	•	Brand guidelines and style guides
+	•	Brand positioning and messaging
+	•	Graphic Design
+	•	Social media graphics and templates
+	•	Digital ad creative
+	•	Infographics and data visualization
+	•	Presentation design
+	•	Email templates
+	•	Web Design Support
+	•	Landing page design
+	•	Website redesign consultation
+	•	UI/UX recommendations
+	•	WordPress customization
+Target Client Profile
+Primary Client Types
+	•	Local Restaurants & Hospitality
+	•	Independent restaurants and restaurant groups
+	•	Coffee shops and cafes
+	•	Breweries and wineries
+	•	Hotels and bed & breakfasts
+	•	Retail & E-commerce
+	•	Local boutiques and specialty retail
+	•	Seattle-based e-commerce brands
+	•	Outdoor and adventure gear shops
+	•	Home goods and lifestyle stores
+	•	Professional Services
+	•	Law firms
+	•	Accounting and financial advisors
+	•	Real estate agencies
+	•	Healthcare practices (dental, medical, wellness)
+	•	Consulting firms
+	•	Home Services
+	•	Contractors and remodeling companies
+	•	Landscaping and outdoor services
+	•	Cleaning services
+	•	HVAC and electrical services
+	•	Local Tech & Startups
+	•	Early-stage Seattle startups
+	•	SaaS companies (pre-Series A)
+	•	Mobile app developers
+	•	Tech service providers
+Typical Client Size
+	•	Annual revenue: $500K - $10M
+	•	Marketing budget: $3K - $25K per month
+	•	Looking for strategic partner, not just execution
+	•	Value local expertise and Seattle market knowledge
+Service Packages
+Starter Package ($3,500/month)
+	•	Social media management (3 platforms)
+	•	Monthly blog content (4 posts)
+	•	Basic SEO optimization
+	•	Monthly performance reporting
+Growth Package ($7,500/month)
+	•	Everything in Starter
+	•	PPC campaign management (up to $5K ad spend)
+	•	Email marketing (2 campaigns per month)
+	•	Landing page optimization
+	•	Bi-weekly strategy calls
+Scale Package ($15,000/month)
+	•	Everything in Growth
+	•	Comprehensive content strategy
+	•	Marketing automation implementation
+	•	Advanced analytics and attribution
+	•	Creative services (10 hours/month)
+	•	Weekly strategy sessions
+Custom Enterprise Solutions
+	•	Tailored packages for larger clients
+	•	Typically $20K+ per month
+	•	Full-service marketing department replacement
+Team Structure
+Leadership
+	•	Sarah Chen - Founder & CEO (Former Amazon Marketing Manager)
+	•	Marcus Rodriguez - Co-founder & Creative Director (Former Microsoft Brand Strategist)
+Core Team
+	•	Digital Marketing Manager - Oversees SEO, PPC, and social media
+	•	Content Strategist - Manages content creation and editorial calendar
+	•	Marketing Automation Specialist - Handles email marketing and automation platforms
+	•	Senior Copywriter - Writes blog posts, website copy, and ad content
+	•	Graphic Designer - Creates visual content and brand materials
+	•	Social Media Coordinator - Day-to-day social media management
+	•	Account Manager (2) - Client relationship management
+	•	Data Analyst - Analytics, reporting, and performance tracking
+	•	Marketing Coordinator - Administrative support and project coordination
+Contractors & Partners
+	•	Video production team
+	•	Photographer
+	•	Web developer
+	•	PR specialist
+Technology Stack
+Core Platforms
+	•	Project Management: Asana, Slack
+	•	Analytics: Google Analytics 4, Google Search Console, SEMrush
+	•	Social Media: Hootsuite, Meta Business Suite, Later
+	•	Email Marketing: Mailchimp, HubSpot, Klaviyo
+	•	Design: Adobe Creative Suite, Canva, Figma
+	•	SEO Tools: Ahrefs, Moz, Screaming Frog
+	•	PPC Management: Google Ads, Meta Ads Manager, Google Ads Editor
+	•	Reporting: Google Data Studio (Looker Studio), Supermetrics
+	•	CRM: HubSpot, Salesforce (for larger clients)
+Competitive Advantages
+	•	Local Market Expertise: Deep understanding of Seattle demographics, culture, and business landscape
+	•	Enterprise Experience, Local Focus: Team brings Fortune 500 experience to small and medium businesses
+	•	Integrated Approach: Combines creative and analytical capabilities under one roof
+	•	Transparent Reporting: Real-time dashboards and detailed monthly reports
+	•	Agile & Responsive: Small enough to be nimble, experienced enough to deliver results
+	•	Seattle Network: Strong relationships with local influencers, media, and business community
+Typical Client Engagement
+Onboarding Process (Month 1)
+	•	Discovery workshop and brand audit
+	•	Competitive analysis
+	•	Marketing strategy development
+	•	Goal setting and KPI definition
+	•	Platform and asset access collection
+Ongoing Management
+	•	Weekly internal team syncs
+	•	Bi-weekly or monthly client check-ins
+	•	Continuous optimization and testing
+	•	Monthly performance reporting
+	•	Quarterly strategy reviews
+Common Deliverables
+	•	Monthly analytics reports
+	•	Social media content calendars
+	•	Blog post publishing
+	•	Ad campaign management and optimization
+	•	Email campaigns
+	•	Creative assets
+	•	Strategic recommendations
+Business Challenges & Opportunities
+Current Challenges
+	•	Balancing client demands with team capacity
+	•	Keeping up with rapidly changing platform algorithms and features
+	•	Demonstrating ROI for brand-building activities
+	•	Managing client expectations around timelines and results
+	•	Staying current with marketing technology landscape
+Growth Opportunities
+	•	Expanding into Pacific Northwest markets (Portland, Vancouver BC)
+	•	Developing vertical-specific expertise (e.g., hospitality marketing)
+	•	Creating productized service offerings
+	•	Building out video production capabilities in-house
+	•	Developing proprietary marketing automation frameworks
+Financial Overview
+	•	Annual Revenue: ~$1.8M (projected 2024)
+	•	Average Client Lifetime Value: $85K
+	•	Client Retention Rate: 78%
+	•	Average Client Count: 20-25 active clients
+	•	Primary Revenue Model: Monthly retainer fees (85%), project-based work (15%)
+Success Metrics
+Internal KPIs
+	•	Client retention rate
+	•	Monthly Recurring Revenue (MRR) growth
+	•	Team utilization rate
+	•	Average project profitability
+	•	New client acquisition cost
+Client Success Metrics (Vary by Service)
+	•	Website traffic growth
+	•	Lead generation volume
+	•	Conversion rate improvement
+	•	Social media engagement rates
+	•	Email open and click-through rates
+	•	Return on Ad Spend (ROAS)
+	•	Search ranking improvements
+	•	Brand awareness metrics
+Company Culture & Values
+	•	Collaborative: We succeed together
+	•	Data-Informed: We test, measure, and optimize
+	•	Creative: We think outside the coop
+	•	Accountable: We own our results
+	•	Local: We invest in our Seattle community
+
+Document Version: 1.0 Last Updated: January 2026 Prepared for: Internal Use & Case Study Documentation
+
